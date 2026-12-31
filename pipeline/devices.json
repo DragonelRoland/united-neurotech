@@ -1,0 +1,333 @@
+[
+ {
+  "id": "neuralband",
+  "product": "Neural Band",
+  "maker": "Meta",
+  "reads": "muscles at the wrist",
+  "where": "wrist",
+  "stat": "$799 with the glasses",
+  "zone": "out",
+  "preds": [
+   "b20"
+  ],
+  "picture": {
+   "page": "https://www.meta.com/ai-glasses/accessories/neural-band/",
+   "url": "https://lookaside.fbsbx.com/catalog_manager/media/?image_id=717342507372612",
+   "credit": "Meta",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "nextsense",
+  "product": "Smartbuds",
+  "maker": "NextSense",
+  "reads": "in the ear, electrical",
+  "where": "ear",
+  "stat": "6 sensors · $349",
+  "zone": "out",
+  "preds": [
+   "b20",
+   "b26",
+   "b29",
+   "b6",
+   "b14",
+   "b33"
+  ],
+  "picture": {
+   "page": "https://nextsense.io",
+   "url": "https://nextsense.io/cdn/shop/files/NS_Product_1_3.png?v=1770934594",
+   "credit": "NextSense",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "muse",
+  "product": "Muse S Athena",
+  "maker": "Interaxon",
+  "reads": "forehead, electrical and light",
+  "where": "forehead",
+  "stat": "4 channels · from $475",
+  "zone": "out",
+  "preds": [
+   "b20",
+   "b26",
+   "b29",
+   "b6",
+   "b14",
+   "b33"
+  ],
+  "picture": {
+   "page": "https://choosemuse.com/",
+   "url": "https://choosemuse.com/cdn/shop/files/v4-home-spec-athena-carbon-front-1982.webp?v=1797891299&width=1982",
+   "credit": "Interaxon",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "neurable",
+  "product": "Neurable One",
+  "maker": "Neurable",
+  "reads": "around the ears, electrical",
+  "where": "ears",
+  "stat": "12 sensors · $499",
+  "zone": "out",
+  "preds": [
+   "b20",
+   "b26",
+   "b29",
+   "b6",
+   "b14",
+   "b33"
+  ],
+  "picture": {
+   "page": "https://www.neurable.com/products/neurable-one",
+   "url": "https://cdn.prod.website-files.com/68236712486104f66d06ca97/6b25a2e92cefa5f1b0ed0952_img_hero-white_1.png",
+   "credit": "Neurable",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "emotiv",
+  "product": "EPOC X",
+  "maker": "Emotiv",
+  "reads": "scalp, electrical",
+  "where": "scalp",
+  "stat": "14 channels",
+  "zone": "out",
+  "preds": [
+   "b20",
+   "b26",
+   "b29",
+   "b6",
+   "b14",
+   "b33"
+  ],
+  "picture": {
+   "page": "https://www.emotiv.com/epoc-x",
+   "url": "https://framerusercontent.com/images/fZXwoaVngu34ol3cjhNxV5FWWA.png",
+   "credit": "Emotiv",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "sabi",
+  "product": "Sabi cap",
+  "maker": "Sabi",
+  "reads": "scalp, electrical",
+  "where": "scalp",
+  "stat": "not shipping yet",
+  "zone": "out",
+  "preds": [
+   "b20",
+   "b26",
+   "b29",
+   "b6",
+   "b14",
+   "b33"
+  ],
+  "picture": {
+   "page": "https://sabi.com",
+   "url": "https://sabi.com/sabi_beanie.png",
+   "credit": "Sabi",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "galea",
+  "product": "Galea",
+  "maker": "OpenBCI",
+  "reads": "scalp and face, electrical",
+  "where": "scalp, face",
+  "stat": "",
+  "zone": "out",
+  "preds": [
+   "b20",
+   "b26",
+   "b29"
+  ],
+  "picture": {
+   "page": "https://galea.co",
+   "url": "https://galea.co/assets/galea2-D335nUYW.png",
+   "credit": "OpenBCI",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "kernel",
+  "product": "Flow 2",
+  "maker": "Kernel",
+  "reads": "whole head, light",
+  "where": "whole head",
+  "stat": "3,500 channels",
+  "zone": "out",
+  "preds": [
+   "b20",
+   "b26",
+   "b29"
+  ],
+  "picture": {
+   "page": "https://www.kernel.com",
+   "url": "https://www.kernel.com/img/flow-2.jpg",
+   "credit": "Kernel",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "nudge",
+  "product": "Nudge Zero",
+  "maker": "Nudge",
+  "reads": "ultrasound, writes",
+  "where": "ultrasound",
+  "stat": "",
+  "zone": "out",
+  "preds": [
+   "b37",
+   "b16"
+  ],
+  "picture": {
+   "page": "https://www.nudge.com/blog/about",
+   "url": "https://nudge.com/static/device_real_image_back.png",
+   "credit": "Nudge",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "forest1",
+  "product": "Forest 1",
+  "maker": "Arbor Neuroscience (was Forest Neurotech)",
+  "reads": "ultrasound, through a skull window",
+  "where": "skull window",
+  "stat": "",
+  "zone": "in",
+  "preds": [
+   "b36",
+   "b16"
+  ],
+  "picture": {
+   "page": "https://www.arborneuroscience.org/technology.html",
+   "url": "https://www.arborneuroscience.org/images/forest1-schematic.png",
+   "credit": "Arbor Neuroscience",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "neuropace",
+  "product": "RNS System",
+  "maker": "NeuroPace",
+  "reads": "in the skull, leads to the brain",
+  "where": "in the skull",
+  "stat": "",
+  "zone": "in",
+  "preds": [
+   "b31",
+   "b17"
+  ],
+  "picture": {
+   "page": "https://www.neuropace.com/providers/battery-life/",
+   "url": "https://www.neuropace.com/wp-content/uploads/2022/03/RNS_NeuroPace-product-RGB-transparent.png",
+   "credit": "NeuroPace",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "layer7",
+  "product": "Layer 7",
+  "maker": "Precision Neuroscience",
+  "reads": "on the brain surface",
+  "where": "brain surface",
+  "stat": "1,024 electrodes",
+  "zone": "in",
+  "preds": [
+   "b31",
+   "b17",
+   "b28"
+  ],
+  "picture": {
+   "page": "https://www.precisionneuro.io/our-technology",
+   "url": "https://cdn.sanity.io/images/883wn8od/production/70e949f9dd2cedeeda36f8eb88ce69939b31b3b9-1024x573.jpg",
+   "credit": "Precision Neuroscience",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "stentrode",
+  "product": "Stentrode",
+  "maker": "Synchron",
+  "reads": "in a blood vessel",
+  "where": "blood vessel",
+  "stat": "",
+  "zone": "in",
+  "preds": [
+   "b31",
+   "b17",
+   "b28",
+   "b36"
+  ],
+  "picture": {
+   "page": "https://synchron.com/technology",
+   "url": "https://cdn.sanity.io/images/e828r2sn/production/a020b6863688d18922a674cbf4dc20335c988bf8-2400x1600.jpg",
+   "credit": "Synchron",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "n1",
+  "product": "N1",
+  "maker": "Neuralink",
+  "reads": "in the cortex",
+  "where": "cortex",
+  "stat": "over 1,000 electrodes",
+  "zone": "in",
+  "preds": [
+   "b31",
+   "b17",
+   "b28"
+  ],
+  "picture": {
+   "page": "https://neuralink.com/updates/building-safe-implantable-devices/",
+   "url": "https://content.neuralink.com/images/updates/building-safe-implantable-devices/img-5136-color-corrected.webp",
+   "credit": "Neuralink",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "connexus",
+  "product": "Connexus",
+  "maker": "Paradromics",
+  "reads": "in the cortex",
+  "where": "cortex",
+  "stat": "421 electrodes",
+  "zone": "in",
+  "preds": [
+   "b31",
+   "b17",
+   "b28"
+  ],
+  "picture": {
+   "page": "https://paradromics.com/product/",
+   "url": "https://paradromics.com/wp-content/uploads/2026/09/flat1.png",
+   "credit": "Paradromics",
+   "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "utah",
+  "product": "Utah array",
+  "maker": "Blackrock Neurotech",
+  "reads": "in the cortex",
+  "where": "cortex",
+  "stat": "96 to 128 electrodes · 4 mm",
+  "zone": "in",
+  "preds": [
+   "b31",
+   "b17",
+   "b28"
+  ],
+  "picture": {
+   "page": "https://blackrockneurotech.com/products/",
+   "url": "https://blackrockneurotech.com/wp-content/uploads/2023/04/Utah-Array-NeuroPort-2.jpg",
+   "credit": "Blackrock Neurotech",
+   "as_of": "2026-12-31"
+  }
+ }
+]

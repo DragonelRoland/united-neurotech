@@ -190,7 +190,7 @@ data = {
   "name": "United Neurotech",
   "tagline": "A manifesto published in October 2026 argues that the recipe behind modern AI, more data and bigger models, will let us read the brain without surgery before the decade ends. This page tracks its dated predictions against public numbers and says where the evidence points.",
   "essay": {"title": "Phase Lock", "author": "Saturnin Pugnet", "url": "https://phaselock.satpugnet.com/", "version": "v1.3", "date": "2026-10-23"},
-  "data_as_of": "2026-12-27",
+  "data_as_of": "2026-12-31",
   "note": "First draft: readings are one reader's judgement and have not been checked by a second person. Independent; not affiliated with the author.",
   "scoreboard_note": "Two of the sixteen were arguably true before the essay was published. The first real deadline is the end of 2027.",
   "assumptions_lead": "The essay names them itself: if all three hold, it expects consumers to communicate with machines by thought this decade. Every dated prediction below depends on at least one.",
@@ -213,5 +213,17 @@ data = {
  },
  "assumptions": assumptions, "meters": meters, "predictions": preds
 }
+# Devices of the line-up and the companies named next to a prediction: kept by hand in two files beside this script.
+here = __import__("os").path.dirname(__file__)
+data["devices"] = json.load(open(here + "/devices.json"))
+movers = json.load(open(here + "/movers.json"))
+ids = {p["id"] for p in preds}
+for d in data["devices"]:
+    assert set(d["preds"]) <= ids, d["id"]
+for p in preds:
+    p["movers"] = movers.get(p["id"], [])
+for m in meters:
+    P_ = next(p for p in preds if p["id"] == m["pred"])
+    P_["today"], P_["target"], P_["unit"] = m["today"], m["target"], m["unit"]
 json.dump(data, open(out, "w"), indent=1, ensure_ascii=False)
 print("ok", len(preds), "predictions,", len(meters), "meters")

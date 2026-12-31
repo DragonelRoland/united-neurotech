@@ -9,7 +9,7 @@
    "version": "v1.3",
    "date": "2026-10-23"
   },
-  "data_as_of": "2026-12-27",
+  "data_as_of": "2026-12-31",
   "note": "First draft: readings are one reader's judgement and have not been checked by a second person. Independent; not affiliated with the author.",
   "scoreboard_note": "Two of the sixteen were arguably true before the essay was published. The first real deadline is the end of 2027.",
   "assumptions_lead": "The essay names them itself: if all three hold, it expects consumers to communicate with machines by thought this decade. Every dated prediction below depends on at least one.",
@@ -443,6 +443,9 @@
      "url": "https://www.biopharmatrend.com/news/openai-backs-ultrasound-based-brain-computer-interface-startup-with-252m-seed-round-1470/",
      "note": "Press report, January 2026 · Merge Labs; also Bain Capital and Gabe Newell"
     }
+   ],
+   "movers": [
+    "Merge Labs"
    ]
   },
   {
@@ -466,7 +469,20 @@
      "url": "https://newmarketpitch.com/blogs/news/brain-computer-interface-funding-trends",
      "note": "Tracker estimate · BCI only: $233M+ in 2024, $1.3B+ in 2025, $2.6B+ in 2026"
     }
-   ]
+   ],
+   "movers": [
+    "Precision Neuroscience",
+    "Merge Labs"
+   ],
+   "today": {
+    "value": 4133000000.0,
+    "date": "2026-12-17"
+   },
+   "target": {
+    "value": 8000000000.0,
+    "year": 2029
+   },
+   "unit": "$"
   },
   {
    "id": "b3",
@@ -478,7 +494,8 @@
    "reading": "No frontier model's documentation lists brain recordings as training data.",
    "criterion": "A model card, paper or official statement from a frontier lab saying that human brain recordings were part of the training data of a released general-purpose model.",
    "changes": "Such a statement. A data-licensing deal between a lab and a neural data company would be the leading sign.",
-   "evidence": []
+   "evidence": [],
+   "movers": []
   },
   {
    "id": "b4",
@@ -490,7 +507,8 @@
    "reading": "No paper or post from a frontier lab naming brain-computer interfaces as a way to align AI was found. Not searched systematically yet.",
    "criterion": "A paper or official blog post by OpenAI, Anthropic, Google DeepMind, Meta or xAI that presents neural data or brain-computer interfaces as a method for AI alignment or safety, not only as a product.",
    "changes": "Such a post.",
-   "evidence": []
+   "evidence": [],
+   "movers": []
   },
   {
    "id": "b22",
@@ -518,7 +536,19 @@
      "url": "https://arxiv.org/abs/2611.03165",
      "note": "Preprint, Nov 2026 · 79,910 hours of EEG"
     }
-   ]
+   ],
+   "movers": [
+    "Meta AI"
+   ],
+   "today": {
+    "value": 798943,
+    "date": "2026-12-15"
+   },
+   "target": {
+    "value": 10000000.0,
+    "year": 2030
+   },
+   "unit": "hours"
   },
   {
    "id": "b2",
@@ -546,7 +576,17 @@
      "url": "https://arxiv.org/abs/2509.24222",
      "note": "Sep 2025 · gains flatten above 800M parameters on a 10,000-hour corpus (appendix)"
     }
-   ]
+   ],
+   "movers": [],
+   "today": {
+    "value": 1970000000.0,
+    "date": "2026-11-02"
+   },
+   "target": {
+    "value": 1000000000000.0,
+    "year": 2030
+   },
+   "unit": "parameters"
   },
   {
    "id": "b12",
@@ -558,7 +598,8 @@
    "reading": "No frontier lab has published this. The essay's own text and its source note disagree on what the existing research shows: the text says brain tuning improves performance, the note says it does so “without harming” it.",
    "criterion": "A frontier lab's paper or model card showing that training on brain recordings improves a named public benchmark for one of its flagship models, against the same model without it.",
    "changes": "Such a paper.",
-   "evidence": []
+   "evidence": [],
+   "movers": []
   },
   {
    "id": "b20",
@@ -586,6 +627,10 @@
      "url": "https://arxiv.org/abs/2406.04328",
      "note": "2024 · “generalisation across participants, datasets, tasks, and even to novel subjects”"
     }
+   ],
+   "movers": [
+    "AllJoined",
+    "CTRL-labs"
    ]
   },
   {
@@ -614,6 +659,9 @@
      "url": "https://doi.org/10.1016/j.cell.2025.06.015",
      "note": "2025 · implant, inner speech, 26 to 54% word error rate on a 125,000-word vocabulary"
     }
+   ],
+   "movers": [
+    "Meta AI"
    ]
   },
   {
@@ -622,7 +670,8 @@
    "claim": "A consumer BCI reconstructs a user's mind's eye as an image on their phone",
    "byYear": 2031,
    "conf": 65,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b24",
@@ -630,7 +679,8 @@
    "claim": "A BCI decodes imagined scenes across multiple sensorial modalities, including sound, motion, and felt sensation",
    "byYear": 2034,
    "conf": 70,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b14",
@@ -648,6 +698,9 @@
      "url": "https://www.neurofounders.co/articles/inside-the-beanie-that-transforms-thought-to-text",
      "note": "Press report · company claims; $50M seed in October 2026"
     }
+   ],
+   "movers": [
+    "Sabi"
    ]
   },
   {
@@ -656,7 +709,8 @@
    "claim": "The first brain-to-brain transfer of a complex, nonverbal concept between two people is demonstrated and independently verified",
    "byYear": 2033,
    "conf": 80,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b28",
@@ -664,7 +718,10 @@
    "claim": "BCI systems restore vision, hearing, and limb control to near-natural levels",
    "byYear": 2034,
    "conf": 90,
-   "status": "later"
+   "status": "later",
+   "movers": [
+    "Science Corporation"
+   ]
   },
   {
    "id": "b16",
@@ -672,7 +729,8 @@
    "claim": "A venture-backed company ships a bidirectional read-and-write BCI for healthy adults",
    "byYear": 2032,
    "conf": 50,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b23",
@@ -680,7 +738,8 @@
    "claim": "A BCI reconstructs and replays a specific autobiographical memory with recognizable detail",
    "byYear": 2038,
    "conf": 80,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b27",
@@ -688,7 +747,8 @@
    "claim": "A BCI writes or alters the content of an autobiographical memory",
    "byYear": 2039,
    "conf": 65,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b18",
@@ -696,7 +756,8 @@
    "claim": "A credible whole brain emulation of a specific human is demonstrated",
    "byYear": 2041,
    "conf": 60,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b6",
@@ -719,7 +780,20 @@
      "url": "https://www.neurofounders.co/articles/eeg-devices-in-2026-headsets-headbands-earbuds",
      "note": "Prices and channel counts for current devices; no unit numbers"
     }
-   ]
+   ],
+   "movers": [
+    "Neurable",
+    "Muse"
+   ],
+   "today": {
+    "value": 500000,
+    "date": "2026-12-27"
+   },
+   "target": {
+    "value": 10000000.0,
+    "year": 2030
+   },
+   "unit": "devices"
   },
   {
    "id": "b8",
@@ -727,7 +801,8 @@
    "claim": "BCI has its \"Tesla moment\": a flagship consumer product becomes widely recognizable",
    "byYear": 2031,
    "conf": 65,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b17",
@@ -735,7 +810,8 @@
    "claim": "Active invasive BCI use exceeds ten million people worldwide",
    "byYear": 2040,
    "conf": 70,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b19",
@@ -743,7 +819,8 @@
    "claim": "Cognitive-state-aware BCI is used by more than 5% of frontier-model users",
    "byYear": 2035,
    "conf": 65,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b9",
@@ -766,7 +843,8 @@
      "url": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2024/02/Critical-and-Emerging-Technologies-List-2024-Update.pdf",
      "note": "Official document · subfield “Neurotechnologies”"
     }
-   ]
+   ],
+   "movers": []
   },
   {
    "id": "b29",
@@ -794,7 +872,17 @@
      "url": "https://doi.org/10.1038/s41586-025-09255-w",
      "note": "Wrist muscle signals · works with no calibration after training on up to 6,527 people"
     }
-   ]
+   ],
+   "movers": [],
+   "today": {
+    "value": 60,
+    "date": "2026-12-27"
+   },
+   "target": {
+    "value": 5,
+    "year": 2029
+   },
+   "unit": "minutes"
   },
   {
    "id": "b30",
@@ -806,7 +894,8 @@
    "reading": "No lab has said so publicly.",
    "criterion": "A statement by a frontier lab that brain recordings of people were used as a feedback or evaluation signal for a released model.",
    "changes": "Such a statement.",
-   "evidence": []
+   "evidence": [],
+   "movers": []
   },
   {
    "id": "b31",
@@ -829,7 +918,23 @@
      "url": "https://neuralink.com/updates/two-years-of-telepathy/",
      "note": "Company statement · 21 participants in January 2026"
     }
-   ]
+   ],
+   "movers": [
+    "Paradromics",
+    "Synchron",
+    "Neuralink",
+    "Precision Neuroscience",
+    "Neuracle"
+   ],
+   "today": {
+    "value": 138,
+    "date": "2026-10-29"
+   },
+   "target": {
+    "value": 10000,
+    "year": 2030
+   },
+   "unit": "people"
   },
   {
    "id": "b32",
@@ -852,7 +957,8 @@
      "url": "https://cdp.cooley.com/wp-content/uploads/2025/06/Law360-Comparing-New-Neural-Data-Privacy-Laws-In-4-States.pdf",
      "note": "Colorado, California, Montana, Connecticut"
     }
-   ]
+   ],
+   "movers": []
   },
   {
    "id": "b33",
@@ -860,7 +966,11 @@
    "claim": "A non-invasive BCI integrated into glasses, earbuds, or a headband supports all-day use and meaningful decoding in ordinary environments",
    "byYear": 2031,
    "conf": 60,
-   "status": "later"
+   "status": "later",
+   "movers": [
+    "Neurable",
+    "Sabi"
+   ]
   },
   {
    "id": "b34",
@@ -868,7 +978,8 @@
    "claim": "A commercial system enables direct neural control of robots or drones without a manual controller",
    "byYear": 2032,
    "conf": 55,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b35",
@@ -876,7 +987,8 @@
    "claim": "A major neurotechnology company faces regulatory action or mass litigation over neural-data misuse",
    "byYear": 2032,
    "conf": 65,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b36",
@@ -884,7 +996,10 @@
    "claim": "An elective BCI for healthy adults can be implanted through a minimally invasive outpatient procedure without open craniotomy",
    "byYear": 2035,
    "conf": 55,
-   "status": "later"
+   "status": "later",
+   "movers": [
+    "Synchron"
+   ]
   },
   {
    "id": "b37",
@@ -892,7 +1007,8 @@
    "claim": "A BCI reliably induces a targeted mental state, such as sleep, focus, calm, or alertness, on demand",
    "byYear": 2036,
    "conf": 60,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b38",
@@ -900,7 +1016,8 @@
    "claim": "A BCI transfers a motor skill or structured concept in a way that measurably improves performance without conventional practice",
    "byYear": 2037,
    "conf": 50,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b43",
@@ -908,7 +1025,8 @@
    "claim": "A neural implant or neuromodulation system measurably raises a healthy adult's reasoning speed or working memory beyond their own unaugmented baseline on standardized cognitive tests",
    "byYear": 2037,
    "conf": 55,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b39",
@@ -916,7 +1034,8 @@
    "claim": "A recorded multimodal experience from one person can be neurally replayed to another with recognizable sensory and emotional content",
    "byYear": 2038,
    "conf": 60,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b42",
@@ -924,7 +1043,8 @@
    "claim": "A BCI reads and writes neural activity at neuron-level precision across the whole brain, closing a full bidirectional cognition channel",
    "byYear": 2040,
    "conf": 40,
-   "status": "later"
+   "status": "later",
+   "movers": []
   },
   {
    "id": "b41",
@@ -932,7 +1052,341 @@
    "claim": "Multiple humans and an AI collaborate through a shared neural workspace, exchanging concepts without language",
    "byYear": 2045,
    "conf": 45,
-   "status": "later"
+   "status": "later",
+   "movers": []
+  }
+ ],
+ "devices": [
+  {
+   "id": "neuralband",
+   "product": "Neural Band",
+   "maker": "Meta",
+   "reads": "muscles at the wrist",
+   "where": "wrist",
+   "stat": "$799 with the glasses",
+   "zone": "out",
+   "preds": [
+    "b20"
+   ],
+   "picture": {
+    "page": "https://www.meta.com/ai-glasses/accessories/neural-band/",
+    "url": "https://lookaside.fbsbx.com/catalog_manager/media/?image_id=717342507372612",
+    "credit": "Meta",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "nextsense",
+   "product": "Smartbuds",
+   "maker": "NextSense",
+   "reads": "in the ear, electrical",
+   "where": "ear",
+   "stat": "6 sensors · $349",
+   "zone": "out",
+   "preds": [
+    "b20",
+    "b26",
+    "b29",
+    "b6",
+    "b14",
+    "b33"
+   ],
+   "picture": {
+    "page": "https://nextsense.io",
+    "url": "https://nextsense.io/cdn/shop/files/NS_Product_1_3.png?v=1770934594",
+    "credit": "NextSense",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "muse",
+   "product": "Muse S Athena",
+   "maker": "Interaxon",
+   "reads": "forehead, electrical and light",
+   "where": "forehead",
+   "stat": "4 channels · from $475",
+   "zone": "out",
+   "preds": [
+    "b20",
+    "b26",
+    "b29",
+    "b6",
+    "b14",
+    "b33"
+   ],
+   "picture": {
+    "page": "https://choosemuse.com/",
+    "url": "https://choosemuse.com/cdn/shop/files/v4-home-spec-athena-carbon-front-1982.webp?v=1797891299&width=1982",
+    "credit": "Interaxon",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "neurable",
+   "product": "Neurable One",
+   "maker": "Neurable",
+   "reads": "around the ears, electrical",
+   "where": "ears",
+   "stat": "12 sensors · $499",
+   "zone": "out",
+   "preds": [
+    "b20",
+    "b26",
+    "b29",
+    "b6",
+    "b14",
+    "b33"
+   ],
+   "picture": {
+    "page": "https://www.neurable.com/products/neurable-one",
+    "url": "https://cdn.prod.website-files.com/68236712486104f66d06ca97/6b25a2e92cefa5f1b0ed0952_img_hero-white_1.png",
+    "credit": "Neurable",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "emotiv",
+   "product": "EPOC X",
+   "maker": "Emotiv",
+   "reads": "scalp, electrical",
+   "where": "scalp",
+   "stat": "14 channels",
+   "zone": "out",
+   "preds": [
+    "b20",
+    "b26",
+    "b29",
+    "b6",
+    "b14",
+    "b33"
+   ],
+   "picture": {
+    "page": "https://www.emotiv.com/epoc-x",
+    "url": "https://framerusercontent.com/images/fZXwoaVngu34ol3cjhNxV5FWWA.png",
+    "credit": "Emotiv",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "sabi",
+   "product": "Sabi cap",
+   "maker": "Sabi",
+   "reads": "scalp, electrical",
+   "where": "scalp",
+   "stat": "not shipping yet",
+   "zone": "out",
+   "preds": [
+    "b20",
+    "b26",
+    "b29",
+    "b6",
+    "b14",
+    "b33"
+   ],
+   "picture": {
+    "page": "https://sabi.com",
+    "url": "https://sabi.com/sabi_beanie.png",
+    "credit": "Sabi",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "galea",
+   "product": "Galea",
+   "maker": "OpenBCI",
+   "reads": "scalp and face, electrical",
+   "where": "scalp, face",
+   "stat": "",
+   "zone": "out",
+   "preds": [
+    "b20",
+    "b26",
+    "b29"
+   ],
+   "picture": {
+    "page": "https://galea.co",
+    "url": "https://galea.co/assets/galea2-D335nUYW.png",
+    "credit": "OpenBCI",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "kernel",
+   "product": "Flow 2",
+   "maker": "Kernel",
+   "reads": "whole head, light",
+   "where": "whole head",
+   "stat": "3,500 channels",
+   "zone": "out",
+   "preds": [
+    "b20",
+    "b26",
+    "b29"
+   ],
+   "picture": {
+    "page": "https://www.kernel.com",
+    "url": "https://www.kernel.com/img/flow-2.jpg",
+    "credit": "Kernel",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "nudge",
+   "product": "Nudge Zero",
+   "maker": "Nudge",
+   "reads": "ultrasound, writes",
+   "where": "ultrasound",
+   "stat": "",
+   "zone": "out",
+   "preds": [
+    "b37",
+    "b16"
+   ],
+   "picture": {
+    "page": "https://www.nudge.com/blog/about",
+    "url": "https://nudge.com/static/device_real_image_back.png",
+    "credit": "Nudge",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "forest1",
+   "product": "Forest 1",
+   "maker": "Arbor Neuroscience (was Forest Neurotech)",
+   "reads": "ultrasound, through a skull window",
+   "where": "skull window",
+   "stat": "",
+   "zone": "in",
+   "preds": [
+    "b36",
+    "b16"
+   ],
+   "picture": {
+    "page": "https://www.arborneuroscience.org/technology.html",
+    "url": "https://www.arborneuroscience.org/images/forest1-schematic.png",
+    "credit": "Arbor Neuroscience",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "neuropace",
+   "product": "RNS System",
+   "maker": "NeuroPace",
+   "reads": "in the skull, leads to the brain",
+   "where": "in the skull",
+   "stat": "",
+   "zone": "in",
+   "preds": [
+    "b31",
+    "b17"
+   ],
+   "picture": {
+    "page": "https://www.neuropace.com/providers/battery-life/",
+    "url": "https://www.neuropace.com/wp-content/uploads/2022/03/RNS_NeuroPace-product-RGB-transparent.png",
+    "credit": "NeuroPace",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "layer7",
+   "product": "Layer 7",
+   "maker": "Precision Neuroscience",
+   "reads": "on the brain surface",
+   "where": "brain surface",
+   "stat": "1,024 electrodes",
+   "zone": "in",
+   "preds": [
+    "b31",
+    "b17",
+    "b28"
+   ],
+   "picture": {
+    "page": "https://www.precisionneuro.io/our-technology",
+    "url": "https://cdn.sanity.io/images/883wn8od/production/70e949f9dd2cedeeda36f8eb88ce69939b31b3b9-1024x573.jpg",
+    "credit": "Precision Neuroscience",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "stentrode",
+   "product": "Stentrode",
+   "maker": "Synchron",
+   "reads": "in a blood vessel",
+   "where": "blood vessel",
+   "stat": "",
+   "zone": "in",
+   "preds": [
+    "b31",
+    "b17",
+    "b28",
+    "b36"
+   ],
+   "picture": {
+    "page": "https://synchron.com/technology",
+    "url": "https://cdn.sanity.io/images/e828r2sn/production/a020b6863688d18922a674cbf4dc20335c988bf8-2400x1600.jpg",
+    "credit": "Synchron",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "n1",
+   "product": "N1",
+   "maker": "Neuralink",
+   "reads": "in the cortex",
+   "where": "cortex",
+   "stat": "over 1,000 electrodes",
+   "zone": "in",
+   "preds": [
+    "b31",
+    "b17",
+    "b28"
+   ],
+   "picture": {
+    "page": "https://neuralink.com/updates/building-safe-implantable-devices/",
+    "url": "https://content.neuralink.com/images/updates/building-safe-implantable-devices/img-5136-color-corrected.webp",
+    "credit": "Neuralink",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "connexus",
+   "product": "Connexus",
+   "maker": "Paradromics",
+   "reads": "in the cortex",
+   "where": "cortex",
+   "stat": "421 electrodes",
+   "zone": "in",
+   "preds": [
+    "b31",
+    "b17",
+    "b28"
+   ],
+   "picture": {
+    "page": "https://paradromics.com/product/",
+    "url": "https://paradromics.com/wp-content/uploads/2026/09/flat1.png",
+    "credit": "Paradromics",
+    "as_of": "2026-12-31"
+   }
+  },
+  {
+   "id": "utah",
+   "product": "Utah array",
+   "maker": "Blackrock Neurotech",
+   "reads": "in the cortex",
+   "where": "cortex",
+   "stat": "96 to 128 electrodes · 4 mm",
+   "zone": "in",
+   "preds": [
+    "b31",
+    "b17",
+    "b28"
+   ],
+   "picture": {
+    "page": "https://blackrockneurotech.com/products/",
+    "url": "https://blackrockneurotech.com/wp-content/uploads/2023/04/Utah-Array-NeuroPort-2.jpg",
+    "credit": "Blackrock Neurotech",
+    "as_of": "2026-12-31"
+   }
   }
  ]
 }

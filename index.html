@@ -3,286 +3,139 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="conductor-theme" content="none">
-<meta name="conductor-embed-aspect" content="4:3">
-<title>Neurotech tracker (draft)</title>
+<title>United Neurotech: the predictions of Phase Lock, read against public numbers</title>
+<meta name="description" content="Phase Lock makes 37 dated predictions about reading the brain. This page reads each one against public numbers and shows the hardware that has to deliver them. Every figure links to its source.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="United Neurotech">
+<meta property="og:title" content="United Neurotech: the predictions of Phase Lock, read against public numbers">
+<meta property="og:description" content="37 dated predictions about reading the brain, each read against public numbers, and the hardware that has to deliver them.">
 <style>
-:root{
-  color-scheme: light dark;
-  --page: light-dark(#f9f9f9,#0b0b0b); --surface: light-dark(#ffffff,#191919);
-  --ink: light-dark(#191919,#efefef); --ink2: light-dark(#666666,#9c9c9c);
-  --grid: light-dark(#e7e7e7,#303030); --axis: light-dark(#c2c2c2,#474747);
-  --yes: light-dark(#257de0,#338ced); --no: light-dark(#f47230,#e76624);
-  --none: light-dark(#8a8a8a,#7a7a7a);
-  --yes-bg: light-dark(#e6f0fc,#12263d); --no-bg: light-dark(#fdebe1,#3a1f12); --none-bg: light-dark(#efefef,#2a2a2a);
-}
+:root{color-scheme:light;--page:#f7f7f4;--ink:#141413;--ink2:#77756e;--rule:#dddbd3;--mark:#a9efd6}
 *{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
-main{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
-h1{font-size:28px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
-h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);margin:34px 0 4px;font-weight:600}
-h3{font-size:14px;margin:0 0 8px;font-weight:600}
-p{margin:0 0 10px}
-a{color:inherit;text-decoration:underline;text-decoration-color:var(--axis);text-underline-offset:3px}
-.sub{color:var(--ink2);max-width:74ch}
-.lead{color:var(--ink2);font-size:13px;max-width:86ch;margin:0 0 12px}
-.meta{color:var(--ink2);font-size:13px;margin-top:8px}
-.draft{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px dashed var(--axis);color:var(--ink2);margin-left:10px;vertical-align:middle;letter-spacing:0}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
-@media (max-width:860px){.grid3{grid-template-columns:1fr}}
-.card{background:var(--surface);border:1px solid var(--grid);border-radius:10px;padding:16px}
-.big{font-size:34px;font-weight:650;letter-spacing:-.02em;line-height:1.1}
-.small{font-size:13px;color:var(--ink2)}
-.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--ink2);margin-top:8px}
-.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:baseline}
-.kv{display:grid;grid-template-columns:1fr auto;gap:2px 12px;font-size:13px;margin-top:10px}
-.kv b{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
-details.pred{background:var(--surface);border:1px solid var(--grid);border-radius:10px;margin-bottom:8px}
-details.pred>summary{list-style:none;cursor:pointer;padding:12px 16px;display:grid;grid-template-columns:minmax(132px,max-content) 1fr auto;gap:12px;align-items:center}
-details.pred>summary::-webkit-details-marker{display:none}
-details.pred[open]>summary{border-bottom:1px solid var(--grid)}
-.chip{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap;color:var(--ink)}
-.chip.yes,.chip.met{background:var(--yes-bg);box-shadow:inset 0 0 0 1px var(--yes)}
-.chip.no{background:var(--no-bg);box-shadow:inset 0 0 0 1px var(--no)}
-.chip.none{background:var(--none-bg)}
-.chip.loose,.chip.later{background:transparent;box-shadow:inset 0 0 0 1px var(--axis);color:var(--ink2)}
-.ttl{font-weight:600}
-.due{font-size:13px;color:var(--ink2);white-space:nowrap;text-align:right}
-.body{padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
-@media (max-width:860px){.body{grid-template-columns:1fr}details.pred>summary{grid-template-columns:1fr}.due{text-align:left}}
-.lbl{font-size:12px;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em;margin:12px 0 3px}
-.lbl:first-child{margin-top:0}
-blockquote{margin:0 0 10px;padding:2px 0 2px 10px;border-left:3px solid var(--axis);font-size:13px;color:var(--ink2)}
-ul.ev{list-style:none;padding:0;margin:0}
-ul.ev li{font-size:13px;padding:6px 0;border-top:1px solid var(--grid)}
-.chart{position:relative}
-.chart svg{display:block;width:100%;height:auto;overflow:visible}
-.chart text{font:11px -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;fill:var(--ink2)}
-.chart text.end{fill:var(--ink);font-weight:600}
-.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--axis);border-radius:6px;padding:6px 8px;font-size:12px;max-width:260px;display:none;box-shadow:0 2px 8px rgba(0,0,0,.12);z-index:2}
-.tip b{font-variant-numeric:tabular-nums}
-table.t{border-collapse:collapse;font-size:13px;width:100%}
-table.t td,table.t th{padding:7px 10px 7px 0;text-align:left;border-top:1px solid var(--grid);font-variant-numeric:tabular-nums;vertical-align:top}
-table.t th{color:var(--ink2);font-weight:500;border-top:0;font-size:12px}
-table.t td.n,table.t th.n{text-align:right;white-space:nowrap}
+html{scrollbar-gutter:stable}
+body{margin:0;background:var(--page);color:var(--ink);font:13px/1.7 ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--ink)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+mark{background:var(--mark);color:inherit;padding:2px 3px;margin:0 -3px}
+.dim{color:var(--ink2)}
+header{display:flex;justify-content:space-between;align-items:baseline;padding:22px 28px 0;gap:20px;flex-wrap:wrap}
+header nav{display:flex;gap:22px;color:var(--ink2)}
+header nav a{text-decoration:none}
+header nav .on{color:var(--ink)}
+main{padding:0 28px 90px}
+.intro{max-width:680px;margin:54px 0 0 clamp(0px,13vw,190px)}
+.intro p{margin:0 0 14px}
+.bar{display:flex;gap:22px;align-items:baseline;margin:36px 0 6px;color:var(--ink2);flex-wrap:wrap}
+.bar button.on{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.bar .sp{flex:1}
 .scroll{overflow-x:auto}
-.pace{display:flex;align-items:center;gap:8px;min-width:150px}
-.pace .track{position:relative;flex:1;height:8px;border-radius:4px;background:var(--none-bg)}
-.pace .fill{position:absolute;left:0;top:0;height:8px;border-radius:4px;background:var(--yes)}
-.pace .need{position:absolute;top:-4px;width:2px;height:16px;background:var(--ink)}
-footer{margin-top:36px;font-size:13px;color:var(--ink2)}
-footer code{font-size:12px}
+table{width:100%;border-collapse:collapse;min-width:880px}
+th{font-weight:400;color:var(--ink2);text-align:left;padding:7px 14px 7px 0;border-bottom:1px solid var(--ink);white-space:nowrap}
+td{padding:10px 14px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th.r,td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.m{cursor:pointer}
+tr.m:hover td,tr.m.on td{background:color-mix(in srgb,var(--ink) 4%,transparent)}
+td:first-child{min-width:300px}
+td small{display:block;font-size:11px;line-height:1.45;color:var(--ink2)}
+td.nw{white-space:nowrap}
+.no{color:var(--ink2)}
+tr.x td{background:color-mix(in srgb,var(--ink) 3%,transparent);padding:14px 14px 18px clamp(0px,13vw,190px)}
+tr.x p{margin:0 0 8px;max-width:760px}
+tr.x .k{color:var(--ink2)}
+.st{white-space:nowrap}
+.st i{display:inline-block;width:9px;height:9px;margin-right:7px;border:1px solid var(--ink);vertical-align:-1px}
+.st.met i{background:var(--ink)}
+.st.yes i{background:var(--mark)}
+.st.no i{background:linear-gradient(135deg,transparent 44%,var(--ink) 44%,var(--ink) 56%,transparent 56%)}
+.st.none i{border-color:var(--ink2)}
+.st.loose i{border-style:dashed}
+.st.later i{border-color:var(--rule)}
+svg text{font:11px ui-monospace,"SF Mono",Menlo,monospace;fill:var(--ink2)}
+/* device line-up */
+.lineup{margin:44px 0 0;overflow-x:auto;border-bottom:1px solid var(--rule)}
+.lineup .row{display:flex;align-items:stretch;min-width:1180px}
+.lineup .grp{display:flex;flex-direction:column;min-width:0}
+.lineup .zl{font-size:11px;color:var(--ink2);border-top:1px solid var(--rule);padding:5px 0 14px}
+.lineup .figs{display:flex;align-items:flex-end;flex:1}
+.lineup .fig{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;color:var(--ink2);cursor:pointer;padding:0 3px}
+.lineup .fig .pic{height:132px;display:flex;align-items:flex-end;justify-content:center;width:100%}
+.lineup .fig img{display:block;max-width:100%;max-height:132px;object-fit:contain;filter:grayscale(1) contrast(1.04);opacity:.85;transition:filter .15s,opacity .15s}
+.lineup .fig:hover img,.lineup .fig.on img{filter:none;opacity:1}
+.lineup .fig .cap{height:64px;width:100%;padding-top:9px;font-size:11px;line-height:1.45;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lineup .fig .cap b{font-weight:400;color:var(--ink);display:block;overflow:hidden;text-overflow:ellipsis}
+.lineup .fig.on .cap b{background:var(--mark)}
+.lineup .wall{flex:none;width:18px;margin:0 14px;background:repeating-linear-gradient(135deg,var(--ink) 0 1px,transparent 1px 6px);border-left:1px solid var(--ink);border-right:1px solid var(--ink)}
+footer{max-width:680px;margin:70px 0 0 clamp(0px,13vw,190px);color:var(--ink2)}
+footer p{margin:0 0 12px}
 </style>
 </head>
 <body>
-<main>
-  <h1><span id="name"></span><span class="draft">Draft, not published</span></h1>
-  <p class="sub" id="tagline"></p>
-  <div class="meta" id="meta"></div>
-
-  <div class="grid3" id="hero"></div>
-
-  <h2>The three assumptions everything rests on</h2>
-  <p class="lead" id="assump-lead"></p>
-  <div id="assumptions"></div>
-
-  <h2>Distance to the dated targets</h2>
-  <p class="lead" id="meters-lead"></p>
-  <div class="card scroll"><table class="t" id="meters"></table></div>
-  <div id="meter-details" style="margin-top:8px"></div>
-
-  <h2>Events due by 2030</h2>
-  <p class="lead">Predictions that resolve on something happening, not on a number. Each has the test this page applies, because several are worded too loosely to resolve as written.</p>
-  <div id="events"></div>
-
-  <h2>Due after 2030</h2>
-  <p class="lead">Listed with the author's year and confidence. Not graded yet.</p>
-  <div class="card scroll"><table class="t" id="later"></table></div>
-
-  <footer id="foot"></footer>
-</main>
-
-<script type="module">
-const $ = (t, a = {}, ...kids) => { const e = document.createElement(t); for (const k in a) { if (k === "class") e.className = a[k]; else if (k === "text") e.textContent = a[k]; else e.setAttribute(k, a[k]); } kids.flat().forEach(c => c != null && e.append(c)); return e; };
-const NS = "http://www.w3.org/2000/svg";
-const S = (t, a = {}, text) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (text != null) e.textContent = text; return e; };
-const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-const D = s => new Date((s.length === 7 ? s + "-01" : s.length === 4 ? s + "-01-01" : s) + "T00:00:00Z");
-const fmtDate = (s, o = { day: "numeric", month: "short", year: "numeric" }) => D(s).toLocaleDateString("en-GB", { ...o, timeZone: "UTC" });
-const fmtMonth = s => fmtDate(s, s.length <= 7 ? { month: "short", year: "numeric" } : { day: "numeric", month: "short", year: "numeric" });
-const STATUS = { yes: "Leaning yes", no: "Leaning no", none: "No signal yet", met: "Met", loose: "Wording too loose", later: "Not graded yet" };
-const link = (text, url) => url ? $("a", { href: url, target: "_blank", rel: "noopener", text }) : document.createTextNode(text);
-function num(v, unit) {
-  const a = Math.abs(v), sig = x => String(+x.toPrecision(3)); let s;
-  if (a >= 1e12) s = sig(v / 1e12) + " trillion";
-  else if (a >= 1e9) s = sig(v / 1e9) + " billion";
-  else if (a >= 1e6) s = sig(v / 1e6) + " million";
-  else if (a >= 1000) s = Math.round(v).toLocaleString("en-GB");
-  else s = String(+v.toFixed(a < 10 ? 1 : 0));
-  return unit === "$" ? "$" + s : unit ? s + " " + unit : s;
+<header><span>united neurotech</span><nav><span class="on">predictions</span><a href="#about">about</a><a href="https://phaselock.satpugnet.com/" target="_blank" rel="noopener">the essay</a><a href="https://github.com/DragonelRoland/united-neurotech" target="_blank" rel="noopener">data</a></nav></header>
+<main id="app"><p class="intro dim">Loading.</p></main>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const L=(t,u)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+const ST={met:'met',yes:'leaning yes',no:'leaning no',none:'no signal yet',loose:'too loose to grade',later:'due after 2030'};
+const st=s=>`<span class="st ${s}"><i></i>${ST[s]}</span>`;
+const dash='<span class="no">—</span>';
+const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+function num(v,u){
+  if(u==='$')return '$'+(+(v/1e9).toFixed(1))+'B';
+  const w=v>=1e12?(v/1e12)+' trillion':v>=1e9?(+(v/1e9).toPrecision(3))+' billion':v>=1e6?(v/1e6)+' million':Math.round(v).toLocaleString('en-US');
+  return w+' '+u;
 }
-const short = v => { const a = Math.abs(v), g = x => +x.toPrecision(3); return a >= 1e12 ? g(v / 1e12) + "T" : a >= 1e9 ? g(v / 1e9) + "B" : a >= 1e6 ? g(v / 1e6) + "M" : a >= 1e3 ? g(v / 1e3) + "k" : String(g(v)); };
-const times = x => "×" + (x >= 100 ? Math.round(x).toLocaleString("en-GB") : x >= 10 ? x.toFixed(0) : x.toFixed(1));
-
-async function load() {
-  try { const m = await import("conductor"); const { data } = await m.artifact.data(); if (data) return data; } catch (e) {}
-  return fetch("data.json").then(r => r.json());
+let D;
+const HINT=()=>`${D.devices.length} devices, from the wrist to inside the cortex; the hatched bar is the skull · the makers' own pictures, not to scale · click one for the predictions it has to deliver`;
+function lineup(){
+  const fig=d=>`<div class="fig" data-d="${d.id}" title="${esc(d.product)}, ${esc(d.maker)}"><div class="pic"><img src="img/${d.id}.png" alt="${esc(d.product)} by ${esc(d.maker)}" loading="lazy"></div><div class="cap"><b>${esc(d.product)}</b>${esc(d.maker.split(' (')[0])}<br>${esc(d.where)}</div></div>`;
+  const w=D.devices.filter(d=>d.zone==='out'),i=D.devices.filter(d=>d.zone==='in');
+  return `<div class="lineup"><div class="row"><div class="grp" style="flex:${w.length}"><div class="zl">outside the head · ${w.length}</div><div class="figs">${w.map(fig).join('')}</div></div><div class="wall" title="skull"></div><div class="grp" style="flex:${i.length}"><div class="zl">under the skull · ${i.length}</div><div class="figs">${i.map(fig).join('')}</div></div></div></div>
+  <div class="bar" style="margin-top:8px"><span id="dv">${HINT()}</span></div>`;
 }
-
-/* ---------- chart: record over time on a log scale, with the target ---------- */
-function gapChart(host, m) {
-  const W = 520, H = 250, g = { l: 48, r: 118, t: 14, b: 26 };
-  const pts = m.history.map(p => ({ x: +D(p.date), y: p.value, p })), tgt = { x: +D(String(m.target.year) + "-12-31"), y: m.target.value };
-  const now = +D(m.today.date), last = pts.at(-1);
-  const x0 = Math.min(...pts.map(p => p.x)), x1 = tgt.x;
-  const ys = [...pts.map(p => p.y), tgt.y], lo = Math.floor(Math.log10(Math.min(...ys))), hi = Math.ceil(Math.log10(Math.max(...ys)));
-  const sx = x => g.l + (x - x0) / (x1 - x0) * (W - g.l - g.r), sy = y => H - g.b - (Math.log10(y) - lo) / (hi - lo || 1) * (H - g.t - g.b);
-  const svg = S("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": m.title });
-  const stepEvery = Math.max(1, Math.ceil((hi - lo) / 5));
-  for (let e = lo; e <= hi; e += stepEvery) { const y = sy(10 ** e);
-    svg.append(S("line", { x1: g.l, x2: W - g.r, y1: y, y2: y, stroke: css("--grid"), "stroke-width": 1 }));
-    svg.append(S("text", { x: g.l - 6, y: y + 4, "text-anchor": "end" }, (m.unit === "$" ? "$" : "") + short(10 ** e))); }
-  const y0 = new Date(x0).getUTCFullYear(), y1 = m.target.year, every = Math.max(1, Math.ceil((y1 - y0) / 5));
-  for (let y = y0 + 1; y <= y1; y += every) { const x = sx(Date.UTC(y, 0, 1)); if (x < g.l || x > W - g.r) continue; svg.append(S("text", { x, y: H - 8, "text-anchor": "middle" }, String(y))); }
-  // required path: today's value to the target, a straight line on a log scale = constant growth
-  svg.append(S("line", { x1: sx(now), y1: sy(last.y), x2: sx(tgt.x), y2: sy(tgt.y), stroke: css("--ink2"), "stroke-width": 1.5, "stroke-dasharray": "6 4" }));
-  // record so far
-  let d = ""; pts.forEach((p, i) => { const X = sx(p.x), Y = sy(p.y); d += i === 0 ? `M${X},${Y}` : `H${X}V${Y}`; }); d += `H${sx(now)}`;
-  svg.append(S("path", { d, fill: "none", stroke: css("--yes"), "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
-  const tip = $("div", { class: "tip" });
-  const show = (X, rows) => { tip.replaceChildren(...rows); tip.style.display = "block"; const r = svg.getBoundingClientRect(), hr = host.getBoundingClientRect(); tip.style.left = Math.max(0, Math.min(X / W * r.width + 12, hr.width - tip.offsetWidth - 4)) + "px"; tip.style.top = "8px"; };
-  pts.forEach(p => { const c = S("circle", { cx: sx(p.x), cy: sy(p.y), r: 4, fill: css("--yes"), stroke: css("--surface"), "stroke-width": 2 }); svg.append(c);
-    const hit = S("circle", { cx: sx(p.x), cy: sy(p.y), r: 13, fill: "transparent" }); svg.append(hit);
-    hit.addEventListener("pointerenter", () => show(sx(p.x), [$("div", { class: "small", text: fmtMonth(p.p.date) }), $("div", {}, p.p.label + ": ", $("b", { text: num(p.y, m.unit) }))]));
-    hit.addEventListener("pointerleave", () => tip.style.display = "none"); });
-  svg.append(S("circle", { cx: sx(tgt.x), cy: sy(tgt.y), r: 5, fill: css("--surface"), stroke: css("--ink"), "stroke-width": 2 }));
-  const th = S("circle", { cx: sx(tgt.x), cy: sy(tgt.y), r: 13, fill: "transparent" }); svg.append(th);
-  th.addEventListener("pointerenter", () => show(sx(tgt.x) - 150, [$("div", { class: "small", text: "Predicted by end of " + m.target.year }), $("div", {}, $("b", { text: num(tgt.y, m.unit) }), ` · author's confidence ${m.conf}%`)]));
-  th.addEventListener("pointerleave", () => tip.style.display = "none");
-  let ya = sy(last.y) + 4, yb = sy(tgt.y) + 4; if (Math.abs(ya - yb) < 16) { if (ya > yb) ya = yb + 16; else yb = ya + 16; }
-  svg.append(S("text", { x: sx(tgt.x) + 10, y: yb, class: "end" }, `${m.target.year} target ${(m.unit === "$" ? "$" : "") + short(tgt.y)}`));
-  svg.append(S("text", { x: sx(now) + 8, y: Math.min(H - g.b - 4, sy(last.y) + 16) }, `today ${(m.unit === "$" ? "$" : "") + short(last.y)}`));
-  host.append(svg, tip, $("div", { class: "legend" },
-    $("span", {}, Object.assign($("i", { class: "dot" }), { style: "background:var(--yes)" }), "Record so far"),
-    $("span", {}, Object.assign($("i", { class: "dot" }), { style: "background:transparent;border-top:2px dashed var(--ink2);border-radius:0;height:0;width:14px;vertical-align:middle" }), "Pace needed from today"),
-    $("span", {}, Object.assign($("i", { class: "dot" }), { style: "background:var(--surface);box-shadow:inset 0 0 0 2px var(--ink)" }), "Predicted value")));
-  const tb = $("table", { class: "t", style: "margin-top:10px" }, $("tr", {}, $("th", { text: "Date" }), $("th", { text: "Record holder" }), $("th", { class: "n", text: m.unit_long || m.unit })));
-  [...m.history].reverse().forEach(p => tb.append($("tr", {}, $("td", { text: fmtMonth(p.date) }), $("td", {}, link(p.label, p.url)), $("td", { class: "n", text: num(p.value) }))));
-  host.append(tb);
+function page(){
+  const P=D.predictions, due=P.filter(p=>p.byYear<=2030), cnt=s=>due.filter(p=>p.status===s).length;
+  const yrs=[];for(let y=2027;y<=2045;y++)yrs.push(y);
+  const cw=1000/yrs.length,s=15;let g='';
+  yrs.forEach((y,i)=>{g+=`<text x="${i*cw+2}" y="150">${y}</text>`;
+    P.filter(p=>p.byYear===y).forEach((p,j)=>{const x=i*cw+2,yy=122-j*(s+4),f=p.status==='met'?'var(--ink)':p.status==='yes'?'var(--mark)':'none',sk=p.status==='later'?'var(--rule)':p.status==='none'?'var(--ink2)':'var(--ink)';
+      g+=`<g data-p="${p.id}" style="cursor:pointer"><title>${esc(p.claim)}</title><rect x="${x}" y="${yy}" width="${s}" height="${s}" fill="${f}" stroke="${sk}" ${p.status==='loose'?'stroke-dasharray="3 2"':''}/>${p.status==='no'?`<line x1="${x}" y1="${yy+s}" x2="${x+s}" y2="${yy}" stroke="var(--ink)"/>`:''}</g>`})});
+  const rows=P.slice().sort((a,b)=>a.byYear-b.byYear||b.conf-a.conf).map(p=>`<tr class="m" data-p="${p.id}" data-due="${p.byYear<=2030?1:0}"><td>${esc(p.claim)}<small>${esc(p.theme)}</small></td><td class="r">${p.byYear}</td><td class="r">${p.conf}%</td><td class="nw">${st(p.status)}</td><td class="nw">${p.today?`${esc(num(p.today.value,p.unit))} <span class="dim">→ ${esc(num(p.target.value,p.unit))}</span>`:dash}</td><td>${p.movers.length?esc(p.movers.join(', ')):dash}</td></tr>
+  <tr class="x" hidden><td colspan="6">${p.reading?`<p>${esc(p.reading)}</p>`:'<p class="dim">Not graded yet. Predictions due after 2030 are listed, and get a reading when a first result appears.</p>'}${p.criterion?`<p><span class="k">The test this page applies:</span> ${esc(p.criterion)}</p>`:''}${p.changes?`<p><span class="k">What would change the reading:</span> ${esc(p.changes)}</p>`:''}${p.today?`<p><span class="k">Number read on:</span> ${esc(p.today.date)}</p>`:''}${(p.evidence||[]).length?`<p><span class="k">Sources:</span> ${p.evidence.map(e=>L(e.title,e.url)+(e.note?` <span class="dim">(${esc(e.note)})</span>`:'')).join(' · ')}</p>`:''}</td></tr>`).join('');
+  const E=D.meta.essay;
+  $('#app').innerHTML=`<div class="intro"><p>${L('Phase Lock',E.url)}, a manifesto by ${esc(E.author)}, makes 37 dated predictions about reading the brain. This page reads each one against public numbers, and shows the hardware that has to deliver them.</p>
+  <p class="dim">16 fall due by 2030: <mark>${cnt('met')} met, ${cnt('yes')} leaning yes</mark>, ${cnt('no')} leaning no, ${cnt('none')} with no signal yet, ${cnt('loose')} worded too loosely to grade. The author lists all 37 as open.</p>
+  <p class="dim">An early version, read on ${day(D.meta.data_as_of)}. The readings are one reader's judgement. <a href="#about">How it is made</a>.</p></div>
+  ${lineup()}
+  <div style="margin:36px 0 0" class="scroll"><svg viewBox="0 0 1000 158" style="width:100%;min-width:760px;display:block"><line x1="0" y1="139" x2="1000" y2="139" stroke="var(--rule)"/>${g}</svg></div>
+  <div class="bar" style="margin-top:10px">${Object.keys(ST).map(st).join('<span></span>')}</div>
+  <div class="bar"><button class="on" data-f="all">all 37</button><button data-f="due">due by 2030</button><span class="sp"></span><span>one square is one prediction, at its deadline · click a row for the reading and its sources</span></div>
+  <div class="scroll"><table><thead><tr><th>prediction</th><th class="r">by</th><th class="r">his odds</th><th>reading</th><th>today → predicted</th><th>companies it turns on</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <footer id="about">
+   <p>How this page is made. The 37 predictions, their years and the author's odds are quoted from Appendix A of ${L('Phase Lock',E.url)} (${esc(E.version)}). The numbers come from papers, company statements and other trackers; each is linked in its row and marked when it is a company's own claim. Where a prediction is worded too loosely to resolve, the row states the test this page applies, and the bar is this page's own.</p>
+   <p>What is not solid yet. The readings were written by one reader with the help of AI agents and have not been checked by a second person. Funding and the implant count each rest on one tracker. Which predictions a device has to deliver is this page's assignment, not the makers'. Numbers are read by hand; a regular refresh is not built.</p>
+   <p>The pictures are the makers' own, each linked from its device. They are not to scale.</p>
+   <p>Found a mistake, or build one of these devices? <a href="https://github.com/DragonelRoland/united-neurotech/issues/new" target="_blank" rel="noopener">Send a correction on GitHub</a> with a link to the source, or write to <a href="https://x.com/roland_graser" target="_blank" rel="noopener">@roland_graser</a> on X.</p>
+   <p>Made by Roland Graser. Independent: not affiliated with ${esc(E.author)} or with any company named here.</p>
+  </footer>`;
 }
-
-function deadlineChart(host, P) {
-  const years = {}; P.forEach(p => (years[p.byYear] ??= []).push(p));
-  const ys = Object.keys(years).map(Number), a = Math.min(...ys), b = Math.max(...ys), max = Math.max(...Object.values(years).map(v => v.length));
-  const W = 340, H = 150, g = { l: 8, r: 8, t: 16, b: 22 }, bw = (W - g.l - g.r) / (b - a + 1);
-  const svg = S("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Predictions per deadline year" }), tip = $("div", { class: "tip" });
-  svg.append(S("line", { x1: g.l, x2: W - g.r, y1: H - g.b, y2: H - g.b, stroke: css("--axis") }));
-  for (let y = a; y <= b; y++) { const n = (years[y] || []).length, x = g.l + (y - a) * bw + 1, w = bw - 2, h = n / max * (H - g.t - g.b), top = H - g.b - h;
-    if ((y - a) % 3 === 0) svg.append(S("text", { x: x + w / 2, y: H - 7, "text-anchor": "middle" }, String(y)));
-    if (!n) continue;
-    const r = Math.min(4, w / 2, h);
-    const bar = S("path", { d: `M${x},${H - g.b}V${top + r}q0,${-r} ${r},${-r}h${w - 2 * r}q${r},0 ${r},${r}V${H - g.b}Z`, fill: y <= 2030 ? css("--yes") : css("--none") }); svg.append(bar);
-    svg.append(S("text", { x: x + w / 2, y: top - 4, "text-anchor": "middle", class: "end" }, String(n)));
-    const hit = S("rect", { x: x - 1, y: g.t, width: bw, height: H - g.t - g.b, fill: "transparent" }); svg.append(hit);
-    hit.addEventListener("pointerenter", () => { tip.replaceChildren($("div", { class: "small", text: `Due by end of ${y}` }), ...years[y].map(p => $("div", { text: `${p.claim} (${p.conf}%)` }))); tip.style.display = "block"; tip.style.left = Math.min(x / W * 100, 30) + "%"; tip.style.top = "0px"; });
-    hit.addEventListener("pointerleave", () => tip.style.display = "none"); }
-  host.append(svg, tip);
-}
-
-/* ---------- render ---------- */
-const data = await load();
-const P = data.predictions, M = data.meters, byId = Object.fromEntries(P.map(p => [p.id, p]));
-document.title = data.meta.name + " (draft)";
-document.getElementById("name").textContent = data.meta.name;
-document.getElementById("tagline").textContent = data.meta.tagline;
-const E = data.meta.essay;
-document.getElementById("meta").append("Tracks the predictions in ", link(`“${E.title}” by ${E.author}`, E.url), ` (${E.version}, ${fmtDate(E.date)}) · Numbers read ${fmtDate(data.meta.data_as_of)} · ${data.meta.note}`);
-
-// hero 1: scoreboard
-const graded = P.filter(p => p.status !== "later"), cnt = s => P.filter(p => p.status === s).length;
-const confSum = P.reduce((a, p) => a + p.conf, 0) / 100, soon = P.filter(p => p.byYear <= 2030), soonSum = soon.reduce((a, p) => a + p.conf, 0) / 100;
-const c1 = $("div", { class: "card" }, $("h3", { text: "Scoreboard" }), $("div", { class: "big", text: `${cnt("yes") + cnt("met")} – ${cnt("no")}` }),
-  $("div", { class: "small", text: `leaning yes – leaning no, among the ${graded.length} predictions due by 2030` }),
-  $("div", { class: "kv" },
-    $("span", { text: "Met" }), $("b", { text: cnt("met") }),
-    $("span", { text: "Leaning yes" }), $("b", { text: cnt("yes") }),
-    $("span", { text: "Leaning no" }), $("b", { text: cnt("no") }),
-    $("span", { text: "No signal yet" }), $("b", { text: cnt("none") }),
-    $("span", { text: "Wording too loose to grade" }), $("b", { text: cnt("loose") }),
-    $("span", { text: "Due after 2030, not graded" }), $("b", { text: cnt("later") })),
-  $("p", { class: "small", style: "margin-top:10px", text: data.meta.scoreboard_note }));
-// hero 2: what the stated confidences imply
-const c2box = $("div", { class: "chart", style: "margin-top:10px" });
-const c2 = $("div", { class: "card" }, $("h3", { text: "What the author's confidences imply" }), $("div", { class: "big", text: `${soonSum.toFixed(1)} of ${soon.length}` }),
-  $("div", { class: "small", text: `should come true by 2030 if his stated odds are right; ${confSum.toFixed(1)} of all ${P.length}. Average confidence ${Math.round(confSum / P.length * 100)}%.` }),
-  c2box, $("div", { class: "small", text: "Predictions per deadline year. Blue: graded on this page." }));
-// hero 3: the AI clock
-const K = data.clock;
-const c3 = $("div", { class: "card" }, $("h3", { text: "The clock he is racing" }), $("div", { class: "big", text: K.headline }), $("div", { class: "small", text: K.headline_label }),
-  $("div", { class: "kv" }, ...K.rows.flatMap(r => [$("span", {}, link(r.label, r.url)), $("b", { text: r.value })])),
-  $("p", { class: "small", style: "margin-top:10px", text: K.note }));
-document.getElementById("hero").append(c1, c2, c3);
-deadlineChart(c2box, P);
-
-// assumptions
-document.getElementById("assump-lead").textContent = data.meta.assumptions_lead;
-data.assumptions.forEach(a => {
-  const det = $("details", { class: "pred", id: a.id }, $("summary", {}, $("span", {}, $("span", { class: "chip " + a.status, text: a.status_label })), $("span", { class: "ttl", text: a.title }), $("span", { class: "due", text: a.section })),
-    $("div", { class: "body" },
-      $("div", {}, $("div", { class: "lbl", text: "In his words" }), $("blockquote", { text: "“" + a.quote + "”" }),
-        $("div", { class: "lbl", text: "What the evidence says today" }), $("p", { text: a.today }),
-        $("div", { class: "lbl", text: "What would settle it" }), $("p", { class: "small", text: a.settles })),
-      $("div", {}, $("div", { class: "lbl", text: "The number to watch" }), $("p", { text: a.watch }),
-        $("div", { class: "lbl", text: "The case against" }), $("p", { class: "small", text: a.against }),
-        $("div", { class: "lbl", text: "Evidence" }), $("ul", { class: "ev" }, a.evidence.map(ev => $("li", {}, link(ev.title, ev.url), $("div", { class: "small", text: ev.note })))))));
-  document.getElementById("assumptions").append(det); });
-document.getElementById(data.assumptions[1].id).open = true;
-
-// meters
-document.getElementById("meters-lead").textContent = data.meta.meters_lead;
-const mt = document.getElementById("meters");
-mt.append($("tr", {}, $("th", { text: "Prediction" }), $("th", { class: "n", text: "Today" }), $("th", { class: "n", text: "Predicted" }), $("th", { class: "n", text: "Gap" }), $("th", { class: "n", text: "Needed per year" }), $("th", { class: "n", text: "Seen per year" }), $("th", { text: "Seen as a share of needed" }), $("th", { text: "Reading" })));
-const yrs = (a, b) => (+D(b) - +D(a)) / (365.25 * 864e5);
-M.forEach(m => {
-  const p = byId[m.pred], t = m.today, down = m.direction === "down";
-  const gap = down ? t.value / m.target.value : m.target.value / t.value, left = yrs(t.date, m.target.year + "-12-31"), need = gap ** (1 / left);
-  let seen = null; if (m.pace) { const f = down ? m.pace.from.value / m.pace.to.value : m.pace.to.value / m.pace.from.value; seen = f ** (1 / yrs(m.pace.from.date, m.pace.to.date)); }
-  const share = seen && seen > 1 && need > 1 ? Math.log(seen) / Math.log(need) : null;
-  const pace = share == null ? $("span", { class: "small", text: m.pace_note || "no history" }) : $("div", { class: "pace", title: `Growth seen is ${Math.round(share * 100)}% of the growth needed, compared on a log scale` },
-    $("div", { class: "track" }, Object.assign($("div", { class: "fill" }), { style: `width:${Math.min(100, share * 100)}%` })), $("b", { style: "font-size:12px;min-width:38px;text-align:right", text: Math.round(share * 100) + "%" }));
-  mt.append($("tr", {}, $("td", {}, $("a", { href: "#" + m.id, text: m.title }), $("div", { class: "small", text: `by ${m.target.year} · his confidence ${m.conf}%` })),
-    $("td", { class: "n", text: num(t.value, m.unit) }), $("td", { class: "n", text: num(m.target.value, m.unit) }),
-    $("td", { class: "n", text: gap <= 1 ? "reached" : times(gap) }), $("td", { class: "n", text: gap <= 1 ? "–" : times(need) }), $("td", { class: "n", text: seen ? times(seen) : "–" }),
-    $("td", {}, pace), $("td", {}, $("span", { class: "chip " + p.status, text: STATUS[p.status] }))));
-  const right = $("div", { class: "chart" });
-  const det = $("details", { class: "pred", id: m.id }, $("summary", {}, $("span", {}, $("span", { class: "chip " + p.status, text: STATUS[p.status] })), $("span", { class: "ttl", text: p.claim }), $("span", { class: "due", text: `by ${m.target.year} · ${m.conf}%` })),
-    $("div", { class: "body" },
-      $("div", {}, $("div", { class: "lbl", text: "Reading · " + STATUS[p.status] }), $("p", { text: p.reading }),
-        $("div", { class: "lbl", text: "How it is measured" }), $("p", { class: "small", text: p.criterion }),
-        $("div", { class: "lbl", text: "What would change the reading" }), $("p", { class: "small", text: p.changes }),
-        $("div", { class: "lbl", text: "Sources" }), $("ul", { class: "ev" }, p.evidence.map(ev => $("li", {}, link(ev.title, ev.url), $("div", { class: "small", text: ev.note }))))),
-      $("div", {}, $("h3", { text: m.chart_title }), right)));
-  let drawn = false; det.addEventListener("toggle", () => { if (det.open && !drawn) { drawn = true; gapChart(right, m); } });
-  document.getElementById("meter-details").append(det); });
-mt.querySelectorAll("a[href^='#']").forEach(a => a.addEventListener("click", ev => { ev.preventDefault(); const d = document.getElementById(a.getAttribute("href").slice(1)); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); }));
-
-// events
-const meterPreds = new Set(M.map(m => m.pred));
-P.filter(p => p.status !== "later" && !meterPreds.has(p.id)).sort((a, b) => a.byYear - b.byYear).forEach(p => {
-  document.getElementById("events").append($("details", { class: "pred", id: p.id }, $("summary", {}, $("span", {}, $("span", { class: "chip " + p.status, text: STATUS[p.status] })), $("span", { class: "ttl", text: p.claim }), $("span", { class: "due", text: `by ${p.byYear} · ${p.conf}%` })),
-    $("div", { class: "body" },
-      $("div", {}, $("div", { class: "lbl", text: "Reading · " + STATUS[p.status] }), $("p", { text: p.reading }),
-        $("div", { class: "lbl", text: "The test this page applies" }), $("p", { class: "small", text: p.criterion })),
-      $("div", {}, $("div", { class: "lbl", text: "What would change the reading" }), $("p", { class: "small", text: p.changes }),
-        $("div", { class: "lbl", text: "Sources" }), p.evidence.length ? $("ul", { class: "ev" }, p.evidence.map(ev => $("li", {}, link(ev.title, ev.url), $("div", { class: "small", text: ev.note })))) : $("p", { class: "small", text: "None linked yet." }))))); });
-
-// later
-const lt = document.getElementById("later");
-lt.append($("tr", {}, $("th", { class: "n", text: "By" }), $("th", { text: "Prediction" }), $("th", { text: "Theme" }), $("th", { class: "n", text: "His confidence" })));
-P.filter(p => p.status === "later").sort((a, b) => a.byYear - b.byYear).forEach(p => lt.append($("tr", {}, $("td", { class: "n", text: p.byYear }), $("td", { text: p.claim }), $("td", { text: p.theme }), $("td", { class: "n", text: p.conf + "%" }))));
-
-if (location.hash) { const d = document.getElementById(location.hash.slice(1)); if (d) d.open = true; }
-document.getElementById("foot").append(...data.meta.footer.map(t => $("p", { text: t })));
+document.addEventListener('click',e=>{
+  const f=e.target.closest('[data-f]');
+  if(f){f.parentNode.querySelectorAll('[data-f]').forEach(b=>b.classList.toggle('on',b===f));clearDevice();
+    document.querySelectorAll('tr.m').forEach(r=>{const ok=f.dataset.f==='all'||r.dataset.due==='1';r.hidden=!ok;r.classList.remove('on');r.nextElementSibling.hidden=true});return}
+  const dv=e.target.closest('.fig[data-d]');
+  if(dv){const was=dv.classList.contains('on');clearDevice();if(was){document.querySelectorAll('tr.m').forEach(r=>r.hidden=false);return}
+    const d=D.devices.find(x=>x.id===dv.dataset.d);dv.classList.add('on');
+    document.querySelectorAll('[data-f]').forEach(b=>b.classList.toggle('on',b.dataset.f==='all'));
+    $('#dv').innerHTML=`<span style="color:var(--ink)">${esc(d.product)}</span> · ${esc(d.maker)} · ${esc(d.reads)}${d.stat?' · '+esc(d.stat):''} · ${d.preds.length} predictions below · ${L('picture: '+d.picture.credit,d.picture.page)} · click again to clear`;
+    document.querySelectorAll('tr.m').forEach(r=>{r.hidden=!d.preds.includes(r.dataset.p);r.nextElementSibling.hidden=true;r.classList.remove('on')});
+    document.querySelectorAll('g[data-p]').forEach(g=>g.style.opacity=d.preds.includes(g.dataset.p)?1:.18);return}
+  const sq=e.target.closest('g[data-p]');
+  const row=sq?document.querySelector(`tr.m[data-p="${sq.dataset.p}"]`):e.target.closest('tr.m');
+  if(row&&!e.target.closest('a')){if(row.hidden)return;const x=row.nextElementSibling;x.hidden=!x.hidden;row.classList.toggle('on',!x.hidden);if(sq)row.scrollIntoView({block:'center',behavior:'smooth'})}
+});
+function clearDevice(){document.querySelectorAll('.fig').forEach(f=>f.classList.remove('on'));document.querySelectorAll('g[data-p]').forEach(g=>g.style.opacity=1);const h=$('#dv');if(h)h.textContent=HINT()}
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;page();const h=location.hash.slice(1);const f=h&&document.querySelector(`.fig[data-d="${h}"]`);if(f)f.click()}).catch(()=>{$('#app').innerHTML='<p class="intro">The data file did not load. Reload the page.</p>'});
 </script>
 </body>
 </html>
