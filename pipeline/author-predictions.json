@@ -1,0 +1,298 @@
+[
+ {
+  "id": "b1",
+  "theme": "Capital & Labs",
+  "claim": "A frontier AI lab makes an eight-figure investment in BCI",
+  "byYear": 2029,
+  "conf": 80,
+  "status": "open"
+ },
+ {
+  "id": "b13",
+  "theme": "Capital & Labs",
+  "claim": "Cumulative venture funding for BCI exceeds $8 billion",
+  "byYear": 2029,
+  "conf": 90,
+  "status": "open"
+ },
+ {
+  "id": "b3",
+  "theme": "Data & Models",
+  "claim": "AI labs begin incorporating neural data into frontier-model training mixtures",
+  "byYear": 2028,
+  "conf": 65,
+  "status": "open"
+ },
+ {
+  "id": "b4",
+  "theme": "Alignment",
+  "claim": "A frontier AI lab publishes a paper or blog post identifying BCI as an alignment lever",
+  "byYear": 2028,
+  "conf": 80,
+  "status": "open"
+ },
+ {
+  "id": "b22",
+  "theme": "Data & Models",
+  "claim": "A neural dataset reaches 10 million hours of recorded brain activity",
+  "byYear": 2030,
+  "conf": 75,
+  "status": "open"
+ },
+ {
+  "id": "b2",
+  "theme": "Data & Models",
+  "claim": "An open-source brain foundation model exceeding one trillion parameters is released and used by an independent team",
+  "byYear": 2030,
+  "conf": 80,
+  "status": "open"
+ },
+ {
+  "id": "b12",
+  "theme": "Alignment",
+  "claim": "A frontier lab publishes evidence that brain-tuning measurably improves a flagship model on a standardized benchmark",
+  "byYear": 2028,
+  "conf": 75,
+  "status": "open"
+ },
+ {
+  "id": "b20",
+  "theme": "Decoding",
+  "claim": "A non-invasive BCI demonstrates reliable intention decoding that generalizes across unseen users",
+  "byYear": 2027,
+  "conf": 80,
+  "status": "open"
+ },
+ {
+  "id": "b26",
+  "theme": "Decoding",
+  "claim": "A non-invasive BCI reliably decodes inner speech at over 120 words per minute without using muscle signals",
+  "byYear": 2029,
+  "conf": 80,
+  "status": "open"
+ },
+ {
+  "id": "b25",
+  "theme": "Decoding",
+  "claim": "A consumer BCI reconstructs a user's mind's eye as an image on their phone",
+  "byYear": 2031,
+  "conf": 65,
+  "status": "open"
+ },
+ {
+  "id": "b24",
+  "theme": "Decoding",
+  "claim": "A BCI decodes imagined scenes across multiple sensorial modalities, including sound, motion, and felt sensation",
+  "byYear": 2034,
+  "conf": 70,
+  "status": "open"
+ },
+ {
+  "id": "b14",
+  "theme": "Decoding",
+  "claim": "The first non-invasive consumer BCI allowing direct communication with AI launches",
+  "byYear": 2028,
+  "conf": 70,
+  "status": "open"
+ },
+ {
+  "id": "b21",
+  "theme": "Decoding",
+  "claim": "The first brain-to-brain transfer of a complex, nonverbal concept between two people is demonstrated and independently verified",
+  "byYear": 2033,
+  "conf": 80,
+  "status": "open"
+ },
+ {
+  "id": "b28",
+  "theme": "Neural Write",
+  "claim": "BCI systems restore vision, hearing, and limb control to near-natural levels",
+  "byYear": 2034,
+  "conf": 90,
+  "status": "open"
+ },
+ {
+  "id": "b16",
+  "theme": "Neural Write",
+  "claim": "A venture-backed company ships a bidirectional read-and-write BCI for healthy adults",
+  "byYear": 2032,
+  "conf": 50,
+  "status": "open"
+ },
+ {
+  "id": "b23",
+  "theme": "Neural Write",
+  "claim": "A BCI reconstructs and replays a specific autobiographical memory with recognizable detail",
+  "byYear": 2038,
+  "conf": 80,
+  "status": "open"
+ },
+ {
+  "id": "b27",
+  "theme": "Neural Write",
+  "claim": "A BCI writes or alters the content of an autobiographical memory",
+  "byYear": 2039,
+  "conf": 65,
+  "status": "open"
+ },
+ {
+  "id": "b18",
+  "theme": "Emulation",
+  "claim": "A credible whole brain emulation of a specific human is demonstrated",
+  "byYear": 2041,
+  "conf": 60,
+  "status": "open"
+ },
+ {
+  "id": "b6",
+  "theme": "Adoption",
+  "claim": "Cumulative shipments of non-invasive consumer BCI devices exceed 10 million units worldwide",
+  "byYear": 2030,
+  "conf": 75,
+  "status": "open"
+ },
+ {
+  "id": "b8",
+  "theme": "Adoption",
+  "claim": "BCI has its \"Tesla moment\": a flagship consumer product becomes widely recognizable",
+  "byYear": 2031,
+  "conf": 65,
+  "status": "open"
+ },
+ {
+  "id": "b17",
+  "theme": "Adoption",
+  "claim": "Active invasive BCI use exceeds ten million people worldwide",
+  "byYear": 2040,
+  "conf": 70,
+  "status": "open"
+ },
+ {
+  "id": "b19",
+  "theme": "Adoption",
+  "claim": "Cognitive-state-aware BCI is used by more than 5% of frontier-model users",
+  "byYear": 2035,
+  "conf": 65,
+  "status": "open"
+ },
+ {
+  "id": "b9",
+  "theme": "Governance",
+  "claim": "The United States designates BCI a critical and emerging technology",
+  "byYear": 2030,
+  "conf": 90,
+  "status": "open"
+ },
+ {
+  "id": "b29",
+  "theme": "Decoding",
+  "claim": "A non-invasive BCI reaches useful performance on a new user after less than five minutes of calibration",
+  "byYear": 2029,
+  "conf": 75,
+  "status": "open"
+ },
+ {
+  "id": "b30",
+  "theme": "Alignment",
+  "claim": "A major AI lab publicly uses neural feedback in a post-training or model-evaluation pipeline",
+  "byYear": 2030,
+  "conf": 70,
+  "status": "open"
+ },
+ {
+  "id": "b31",
+  "theme": "Adoption",
+  "claim": "The number of active invasive BCI implants exceeds 10,000 worldwide",
+  "byYear": 2030,
+  "conf": 80,
+  "status": "open"
+ },
+ {
+  "id": "b32",
+  "theme": "Governance",
+  "claim": "The United States enacts a federal neural-data framework with enforceable limits on collection, resale, or secondary inference",
+  "byYear": 2030,
+  "conf": 70,
+  "status": "open"
+ },
+ {
+  "id": "b33",
+  "theme": "Hardware",
+  "claim": "A non-invasive BCI integrated into glasses, earbuds, or a headband supports all-day use and meaningful decoding in ordinary environments",
+  "byYear": 2031,
+  "conf": 60,
+  "status": "open"
+ },
+ {
+  "id": "b34",
+  "theme": "Interface",
+  "claim": "A commercial system enables direct neural control of robots or drones without a manual controller",
+  "byYear": 2032,
+  "conf": 55,
+  "status": "open"
+ },
+ {
+  "id": "b35",
+  "theme": "Governance",
+  "claim": "A major neurotechnology company faces regulatory action or mass litigation over neural-data misuse",
+  "byYear": 2032,
+  "conf": 65,
+  "status": "open"
+ },
+ {
+  "id": "b36",
+  "theme": "Hardware",
+  "claim": "An elective BCI for healthy adults can be implanted through a minimally invasive outpatient procedure without open craniotomy",
+  "byYear": 2035,
+  "conf": 55,
+  "status": "open"
+ },
+ {
+  "id": "b37",
+  "theme": "Neural Write",
+  "claim": "A BCI reliably induces a targeted mental state, such as sleep, focus, calm, or alertness, on demand",
+  "byYear": 2036,
+  "conf": 60,
+  "status": "open"
+ },
+ {
+  "id": "b38",
+  "theme": "Neural Write",
+  "claim": "A BCI transfers a motor skill or structured concept in a way that measurably improves performance without conventional practice",
+  "byYear": 2037,
+  "conf": 50,
+  "status": "open"
+ },
+ {
+  "id": "b43",
+  "theme": "Neural Write",
+  "claim": "A neural implant or neuromodulation system measurably raises a healthy adult's reasoning speed or working memory beyond their own unaugmented baseline on standardized cognitive tests",
+  "byYear": 2037,
+  "conf": 55,
+  "status": "open"
+ },
+ {
+  "id": "b39",
+  "theme": "Neural Write",
+  "claim": "A recorded multimodal experience from one person can be neurally replayed to another with recognizable sensory and emotional content",
+  "byYear": 2038,
+  "conf": 60,
+  "status": "open"
+ },
+ {
+  "id": "b42",
+  "theme": "Neural Write",
+  "claim": "A BCI reads and writes neural activity at neuron-level precision across the whole brain, closing a full bidirectional cognition channel",
+  "byYear": 2040,
+  "conf": 40,
+  "status": "open"
+ },
+ {
+  "id": "b41",
+  "theme": "Interface",
+  "claim": "Multiple humans and an AI collaborate through a shared neural workspace, exchanging concepts without language",
+  "byYear": 2045,
+  "conf": 45,
+  "status": "open"
+ }
+]
