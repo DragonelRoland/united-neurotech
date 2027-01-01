@@ -211,6 +211,26 @@
   }
  },
  {
+  "id": "neo",
+  "product": "NEO",
+  "maker": "Neuracle (with Tsinghua University)",
+  "reads": "in the skull, eight electrodes on the membrane around the brain",
+  "where": "in the skull",
+  "stat": "approved for sale in China on 13 March 2026 · 36 people in its trials (company)",
+  "zone": "in",
+  "preds": [
+   "b31",
+   "b17",
+   "b28"
+  ],
+  "picture": {
+   "page": "https://www.tsinghua.edu.cn/en/info/1399/12721.htm",
+   "url": "https://www.tsinghua.edu.cn/__local/6/06/46/EA5E007E4CE325E73D94328C4DA_F888565D_1921FE.png",
+   "credit": "Tsinghua University",
+   "as_of": "2027-01-01"
+  }
+ },
+ {
   "id": "neuropace",
   "product": "RNS System",
   "maker": "NeuroPace",
@@ -288,6 +308,26 @@
    "url": "https://content.neuralink.com/images/updates/building-safe-implantable-devices/img-5136-color-corrected.webp",
    "credit": "Neuralink",
    "as_of": "2026-12-31"
+  }
+ },
+ {
+  "id": "wrs01",
+  "product": "WRS 01",
+  "maker": "StairMed",
+  "reads": "in the cortex",
+  "where": "cortex",
+  "stat": "256 channels · 42 people implanted long-term by 10 December 2026 (company)",
+  "zone": "in",
+  "preds": [
+   "b31",
+   "b17",
+   "b28"
+  ],
+  "picture": {
+   "page": "https://www.stairmed.com/",
+   "url": "https://stairmed-public-assets.oss-cn-shanghai.aliyuncs.com/stairmed-website/media/implant-3d/overview.d8a8bdcc0e3cb13530ea3e5ed759ebb5249ed3bc35cb97b7382a7027ed9c77ab.webp",
+   "credit": "StairMed",
+   "as_of": "2027-01-01"
   }
  },
  {
