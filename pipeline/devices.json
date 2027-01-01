@@ -115,7 +115,7 @@
   "maker": "Sabi",
   "reads": "scalp, electrical",
   "where": "scalp",
-  "stat": "not shipping yet",
+  "stat": "not shipping yet; its own chip for sensing without skin contact announced on 30 Dec 2026",
   "zone": "out",
   "preds": [
    "b20",
